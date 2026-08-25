@@ -1,0 +1,2695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SABARI Bike Service Point - Professional Two-Wheeler Service in Porur, Chennai. 20+ Years Experience. Rated 4.7★ by 1,300+ customers. Royal Enfield Specialists.">
+    <meta name="keywords" content="bike service Chennai, Royal Enfield service Porur, two wheeler repair, bike mechanic Chennai, Interceptor 650 service">
+    <title>SABARI Bike Service Point | Professional Two-Wheeler Service in Porur, Chennai</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== RESET & VARIABLES ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1a237e;
+            --secondary-color: #ff6f00;
+            --accent-color: #0d47a1;
+            --success-color: #2e7d32;
+            --text-dark: #212121;
+            --text-light: #757575;
+            --bg-light: #f5f5f5;
+            --white: #ffffff;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.15);
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== NAVIGATION ===== */
+        .navbar {
+            background: var(--white);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo i {
+            font-size: 2rem;
+            color: var(--secondary-color);
+        }
+
+        .logo small {
+            font-size: 0.7rem;
+            font-weight: 400;
+            color: var(--text-light);
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 4px;
+        }
+
+        .nav-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            border-bottom: 2px solid transparent;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--secondary-color);
+            border-bottom-color: var(--secondary-color);
+        }
+
+        .btn-call {
+            background: var(--secondary-color);
+            color: var(--white) !important;
+            padding: 0.7rem 1.5rem !important;
+            border-radius: 50px;
+            border: none !important;
+        }
+
+        .btn-call:hover {
+            background: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(rgba(10, 10, 20, 0.6), rgba(10, 10, 20, 0.7)), url('images/shop-front.png') center/cover no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            margin-top: 80px;
+            padding: 4rem 0;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.05" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,138.7C960,139,1056,117,1152,96C1248,75,1344,53,1392,42.7L1440,32L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+            background-size: cover;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 111, 0, 0.2) 0%, transparent 50%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .rating-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 0.7rem 1.5rem;
+            border-radius: 50px;
+            margin-top: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .rating-badge i {
+            color: #ffd700;
+            font-size: 1.3rem;
+        }
+
+        .rating-badge span {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .rating-badge small {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .hero-title {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            opacity: 0.95;
+        }
+
+        .hero-description {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+
+        .hero-features {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .feature-item i {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+        }
+
+        .feature-item span {
+            font-weight: 500;
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: 2px solid transparent;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--secondary-color);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #e65100;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 111, 0, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--primary-color);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-outline:hover {
+            background: var(--primary-color);
+            color: var(--white);
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+
+        .scroll-indicator i {
+            font-size: 2rem;
+            color: var(--white);
+            opacity: 0.7;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-20px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+        }
+
+        /* ===== INFO BAR ===== */
+        .info-bar {
+            background: var(--white);
+            padding: 2rem 0;
+            box-shadow: var(--shadow);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .info-item i {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+        }
+
+        .info-item strong {
+            display: block;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .info-item p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* ===== SECTION HEADERS ===== */
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-top: 1.5rem;
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--secondary-color);
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .service-card.featured {
+            border: 2px solid var(--secondary-color);
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--secondary-color);
+            color: var(--white);
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-icon i {
+            font-size: 2.5rem;
+            color: var(--white);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .service-card ul {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card ul li {
+            padding: 0.5rem 0;
+            color: var(--text-light);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .service-card ul li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-color);
+            font-weight: 700;
+        }
+
+        .service-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .service-link:hover {
+            gap: 1rem;
+        }
+
+        /* ===== BRANDS SECTION ===== */
+        .brands {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .brand-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .brand-card:hover {
+            border-color: var(--secondary-color);
+            transform: translateY(-5px);
+        }
+
+        .brand-card.highlight {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--white);
+            position: relative;
+        }
+
+        .brand-card.highlight i {
+            color: #ffd700;
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .brand-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .brand-card.highlight h3,
+        .brand-card.highlight p {
+            color: var(--white);
+        }
+
+        .brand-card p {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .brand-card ul {
+            list-style: none;
+            text-align: left;
+        }
+
+        .brand-card ul li {
+            padding: 0.5rem 0;
+            color: var(--text-light);
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .brand-card.highlight ul li {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .brand-card ul li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--secondary-color);
+        }
+
+        .brand-card.highlight ul li::before {
+            color: #ffd700;
+        }
+
+        /* ===== WHY US SECTION ===== */
+        .why-us {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .why-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .why-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .why-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--secondary-color), #ff8f00);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+
+        .why-icon i {
+            font-size: 3rem;
+            color: var(--white);
+        }
+
+        .why-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .why-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* ===== GALLERY SECTION ===== */
+        .gallery {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            height: 300px;
+            cursor: pointer;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+            padding: 2rem 1rem 1rem;
+            transform: translateY(100%);
+            transition: var(--transition);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-overlay h4 {
+            color: var(--white);
+            font-size: 1.2rem;
+        }
+
+        .gallery-note {
+            text-align: center;
+            color: var(--text-light);
+            font-style: italic;
+        }
+
+        .gallery-note i {
+            color: var(--secondary-color);
+            margin-right: 0.5rem;
+        }
+
+        /* ===== OWNER SECTION ===== */
+        .owner-section {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+        
+        .owner-container {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .owner-image {
+            flex: 1;
+            position: relative;
+        }
+
+        .owner-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .owner-content {
+            flex: 1;
+        }
+
+        .owner-content h3 {
+            font-size: 2rem;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+
+        .owner-content h4 {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .owner-content p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .owner-container {
+                flex-direction: column;
+                gap: 2rem;
+            }
+        }
+
+        /* ===== REVIEWS SECTION ===== */
+        .reviews {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .rating-summary {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .rating-stars {
+            display: flex;
+            gap: 0.3rem;
+        }
+
+        .rating-stars i {
+            color: #ffd700;
+            font-size: 1.5rem;
+        }
+
+        .rating-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .rating-count {
+            color: var(--text-light);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .review-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 1rem;
+        }
+
+        .reviewer-info {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .reviewer-info h4 {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        .review-stars {
+            display: flex;
+            gap: 0.2rem;
+        }
+
+        .review-stars i {
+            color: #ffd700;
+            font-size: 0.9rem;
+        }
+
+        .review-time {
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+
+        .review-card p {
+            color: var(--text-dark);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .review-bike {
+            display: inline-block;
+            background: var(--bg-light);
+            color: var(--primary-color);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .google-reviews-cta {
+            text-align: center;
+        }
+
+        .google-reviews-cta .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+        }
+
+        /* ===== STATS SECTION ===== */
+        .stats {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: var(--white);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-icon {
+            margin-bottom: 1rem;
+        }
+
+        .stat-icon i {
+            font-size: 3rem;
+            color: var(--secondary-color);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact {
+            padding: 5rem 0;
+            background: var(--bg-light);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .contact-info h3,
+        .booking-form h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .contact-icon i {
+            font-size: 1.5rem;
+            color: var(--white);
+        }
+
+        .contact-details h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-details p {
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        .contact-details a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+
+        .closed-day {
+            color: #d32f2f !important;
+            font-weight: 600;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--secondary-color);
+            transform: translateY(-3px);
+        }
+
+        /* ===== BOOKING FORM ===== */
+        .booking-form {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.9rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+
+        .btn-full {
+            width: 100%;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .form-note {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-top: 1rem;
+        }
+
+        .form-note i {
+            color: var(--secondary-color);
+            margin-right: 0.5rem;
+        }
+
+        /* ===== MAP SECTION ===== */
+        .map-section {
+            margin-top: 4rem;
+        }
+
+        .map-section h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .map-container {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+        }
+
+        .map-container iframe {
+            display: block;
+        }
+
+        .map-section .btn {
+            display: inline-flex;
+            margin: 0 auto;
+        }
+
+        /* ===== FAQ SECTION ===== */
+        .faq {
+            padding: 5rem 0;
+            background: var(--white);
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--bg-light);
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: #eeeeee;
+        }
+
+        .faq-question h4 {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .faq-question i {
+            color: var(--secondary-color);
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+        }
+
+        .faq-answer p {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+
+        /* ===== FLOAT BUTTONS ===== */
+        .whatsapp-float,
+        .call-float {
+            position: fixed;
+            text-decoration: none;
+            width: 60px;
+            height: 60px;
+            bottom: 110px;
+            right: 30px;
+            background: #25d366;
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            z-index: 999;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+
+        .call-float {
+            bottom: 30px;
+            background: var(--secondary-color);
+        }
+
+        .whatsapp-float:hover,
+        .call-float:hover {
+            transform: scale(1.1);
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            }
+            50% {
+                box-shadow: 0 5px 25px rgba(37, 211, 102, 0.6);
+            }
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 4rem 0 2rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .logo-icon {
+            color: var(--secondary-color);
+            font-size: 2.2rem;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .logo-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .logo-subtitle {
+            font-size: 0.85rem;
+            color: #666;
+            font-weight: 500;
+            margin-top: 0.3rem;
+        }
+
+        .footer-section h3 i {
+            color: var(--secondary-color);
+        }
+
+        .footer-section h4 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .footer-section p {
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .footer-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .footer-rating i {
+            color: #ffd700;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section ul li a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--secondary-color);
+            padding-left: 5px;
+        }
+
+        .footer-contact li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-contact i {
+            color: var(--secondary-color);
+            margin-top: 0.2rem;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .footer-bottom p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-bottom i {
+            color: #f44336;
+        }
+
+        /* ===== LIGHTBOX ===== */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .lightbox-content {
+            position: relative;
+            max-width: 90%;
+            max-height: 90%;
+        }
+        
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 90vh;
+            border-radius: 10px;
+        }
+        
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+            font-weight: 300;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        @media (max-width: 1024px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: flex;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 80px;
+                flex-direction: column;
+                background: var(--white);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: var(--shadow);
+                padding: 2rem 0;
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .hero {
+                margin-top: 70px;
+                min-height: auto;
+                padding: 3rem 0;
+            }
+            
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .hero-features {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .hero-cta {
+                flex-direction: column;
+            }
+            
+            .services-grid,
+            .brands-grid,
+            .why-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-header h2 {
+                font-size: 2rem;
+            }
+            
+            .whatsapp-float,
+            .call-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.5rem;
+                right: 20px;
+            }
+            
+            .call-float {
+                bottom: 20px;
+            }
+            
+            .whatsapp-float {
+                bottom: 90px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stat-number {
+                font-size: 2.5rem;
+            }
+        }
+        
+        /* ===== SCROLL TO TOP ===== */
+        .scroll-top-float {
+            position: fixed;
+            bottom: 190px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            z-index: 99;
+            transition: var(--transition);
+            border: none;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .scroll-top-float.visible {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .scroll-top-float:hover {
+            background-color: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .scroll-top-float {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+                bottom: 160px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <i class="fas fa-motorcycle logo-icon"></i>
+                        <div class="logo-text">
+                            <span class="logo-title">SABARI</span>
+                            <span class="logo-subtitle">Bike Service Point</span>
+                        </div>
+                    </div>
+                    <div class="nav-toggle" id="navToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="active">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="tel:09841127297" class="btn-call"><i class="fas fa-phone"></i> Call Now</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Professional Two-Wheeler Care</h1>
+                <h2 class="hero-subtitle">Expert Service | Genuine Parts | Trusted Since 20+ Years</h2>
+                <p class="hero-description">Chennai's Most Trusted Bike Service Center in Porur</p>
+                
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-tools"></i>
+                        <span>Expert Mechanics</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Genuine Parts</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-camera"></i>
+                        <span>Photo Updates</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-crown"></i>
+                        <span>RE Specialists</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Book Service Now</a>
+                    <a href="tel:09841127297" class="btn btn-secondary">
+                        <i class="fas fa-phone-alt"></i> 098411 27297
+                    </a>
+                </div>
+                
+                <div class="rating-badge">
+                    <i class="fas fa-star"></i>
+                    <span>4.7/5</span>
+                    <small>1,313+ Reviews</small>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Quick Info Bar -->
+    <section class="info-bar">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <strong>Location</strong>
+                        <p>Porur, Chennai - 600116</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <strong>Working Hours</strong>
+                        <p>Mon-Sat: 8:30 AM - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <strong>Happy Customers</strong>
+                        <p>1,300+ Satisfied Riders</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-award"></i>
+                    <div>
+                        <strong>Experience</strong>
+                        <p>20+ Years in Service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive Two-Wheeler Care for All Brands</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-oil-can"></i>
+                    </div>
+                    <h3>General Service</h3>
+                    <ul>
+                        <li>Engine oil change</li>
+                        <li>Filter replacement</li>
+                        <li>Brake inspection</li>
+                        <li>Chain cleaning & lube</li>
+                        <li>Complete bike wash</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Full Service</h3>
+                    <ul>
+                        <li>Complete engine check</li>
+                        <li>Brake system overhaul</li>
+                        <li>Suspension service</li>
+                        <li>Electrical diagnostics</li>
+                        <li>Performance tuning</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                    <h3>Engine Repair</h3>
+                    <ul>
+                        <li>Engine rebuild</li>
+                        <li>Engine noise diagnosis</li>
+                        <li>Oil leak fixing</li>
+                        <li>Performance restore</li>
+                        <li>Complete overhaul</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brake-warning"></i>
+                    </div>
+                    <h3>Brake Service</h3>
+                    <ul>
+                        <li>Brake pad replacement</li>
+                        <li>ABS repair & service</li>
+                        <li>Brake fluid change</li>
+                        <li>Disc/drum service</li>
+                        <li>Brake calibration</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Belt Drive Installation</h3>
+                    <ul>
+                        <li>Chain to belt conversion</li>
+                        <li>Royal Enfield specialty</li>
+                        <li>Smoother ride quality</li>
+                        <li>Less maintenance</li>
+                        <li>Professional fitting</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3>Clutch Service</h3>
+                    <ul>
+                        <li>Clutch plate replacement</li>
+                        <li>Response improvement</li>
+                        <li>Cable adjustment</li>
+                        <li>Smooth engagement</li>
+                        <li>Expert diagnosis</li>
+                    </ul>
+                    <a href="#contact" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Workshop</h2>
+                <p>See Our Facility & Work in Action</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/shop-front.png" alt="Shop Front">
+                    <div class="gallery-overlay">
+                        <h4>Shop Front</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/service-in-progress.jpeg" alt="Service in Progress">
+                    <div class="gallery-overlay">
+                        <h4>Service in Progress</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/expert-team.jpeg" alt="Expert Team">
+                    <div class="gallery-overlay">
+                        <h4>Expert Team</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/re-specialist.jpeg" alt="Royal Enfield Service">
+                    <div class="gallery-overlay">
+                        <h4>Royal Enfield Specialist</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/workshop-interior.jpeg" alt="Workshop Interior">
+                    <div class="gallery-overlay">
+                        <h4>Workshop Interior</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/quality-assurance.jpeg" alt="Quality Check">
+                    <div class="gallery-overlay">
+                        <h4>Quality Assurance</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands We Service -->
+    <section class="brands">
+        <div class="container">
+            <div class="section-header">
+                <h2>Brands We Service</h2>
+                <p>Expert Care for All Major Motorcycle Brands</p>
+            </div>
+            <div class="brands-grid">
+                <div class="brand-card highlight">
+                    <i class="fas fa-crown"></i>
+                    <h3>Royal Enfield</h3>
+                    <p>Specialists</p>
+                    <ul>
+                        <li>Classic 350</li>
+                        <li>Interceptor 650</li>
+                        <li>GT 650</li>
+                        <li>Hunter 350</li>
+                        <li>Thunderbird</li>
+                        <li>Electra</li>
+                    </ul>
+                </div>
+                <div class="brand-card">
+                    <h3>Yamaha</h3>
+                    <ul>
+                        <li>R15 (V2, V3, V4)</li>
+                        <li>FZ Series</li>
+                        <li>Fazer</li>
+                        <li>MT Series</li>
+                    </ul>
+                </div>
+                <div class="brand-card">
+                    <h3>KTM</h3>
+                    <ul>
+                        <li>Duke 390</li>
+                        <li>Duke 250</li>
+                        <li>RC Series</li>
+                    </ul>
+                </div>
+                <div class="brand-card">
+                    <h3>Bajaj</h3>
+                    <ul>
+                        <li>Dominar 400</li>
+                        <li>Pulsar Series</li>
+                        <li>Apache Series</li>
+                        <li>Avenger</li>
+                    </ul>
+                </div>
+                <div class="brand-card">
+                    <h3>Honda</h3>
+                    <ul>
+                        <li>Shine</li>
+                        <li>CB Series</li>
+                        <li>Unicorn</li>
+                    </ul>
+                </div>
+                <div class="brand-card">
+                    <h3>TVS & Suzuki</h3>
+                    <ul>
+                        <li>Access 125</li>
+                        <li>Apache</li>
+                        <li>All Models</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose SABARI?</h2>
+                <p>Transparency, Quality & Trust - Our Promise to You</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-camera-retro"></i>
+                    </div>
+                    <h3>Photo/Video Updates</h3>
+                    <p>We share WhatsApp photos and videos of your bike during service, showing parts replaced and work done. Complete transparency!</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>Expert Diagnostics</h3>
+                    <p>Test ride and thorough inspection before work begins. We explain issues clearly and suggest only necessary repairs.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    <h3>Genuine Parts Only</h3>
+                    <p>We use only authentic OEM spare parts. No duplicates, no compromises on quality.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Detailed billing with complete spare parts breakdown. Fair prices with no hidden charges.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Customer Education</h3>
+                    <p>We explain repairs and provide maintenance tips so you understand your bike better.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>20+ Years Experience</h3>
+                    <p>Two decades of expertise in two-wheeler service. Trained mechanics who care about your bike.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Meet the Owner Section -->
+    <section class="owner-section">
+        <div class="container">
+            <div class="owner-container">
+                <div class="owner-image">
+                    <img src="images/owner.png" alt="Owner of Sabari Bike Point">
+                </div>
+                <div class="owner-content">
+                    <h3>Meet SABARI</h3>
+                    <h4>Owner & Lead Expert</h4>
+                    <p>Welcome to SABARI Bike Service Point. My passion for motorcycles and commitment to quality service has been the driving force behind this workshop.</p>
+                    <p>With years of hands-on experience, especially with premium bikes like Royal Enfield and sports models, I ensure that every vehicle that enters our workshop receives the utmost care and professional attention it deserves.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer Reviews</h2>
+                <div class="rating-summary">
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="rating-number">4.7/5</span>
+                    <span class="rating-count">Based on 1,313 Google Reviews</span>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">B</div>
+                            <div>
+                                <h4>Bharath Balaji</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-time">3 weeks ago</span>
+                    </div>
+                    <p>I recently gave my Yamaha R15 V4 for a full service. The brakes were very tight, and the bike didn't feel smooth. After the full service, they fixed everything perfectly. Now the bike feels smooth and rides great!</p>
+                    <div class="review-bike">Yamaha R15 V4</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">M</div>
+                            <div>
+                                <h4>Mksachin Sachin</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-time">1 month ago</span>
+                    </div>
+                    <p>I had a full engine rebuild for my GT 650 at Sabari Bike Point, and I am very satisfied with their service. Completed the engine work on time and delivered my bike exactly when they promised. The quality of the work is excellent.</p>
+                    <div class="review-bike">Royal Enfield GT 650</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">U</div>
+                            <div>
+                                <h4>Udhay Kumar</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-time">11 months ago</span>
+                    </div>
+                    <p>Took my Classic 350 for a full service. They actually inspected everything with me standing on spot and suggested only what my bike genuinely needed. No hidden costs, no rush. The bike feels steadier and the clutch response improved a lot.</p>
+                    <div class="review-bike">Royal Enfield Classic 350</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">V</div>
+                            <div>
+                                <h4>Vishnuram</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-time">11 months ago</span>
+                    </div>
+                    <p>I have done my Interceptor service at this shop! Seriously the service was superb, literally I can feel the difference it was so smooth and they asked all the queries before the service and explained everything clearly.</p>
+                    <div class="review-bike">Royal Enfield Interceptor 650</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">P</div>
+                            <div>
+                                <h4>Pablu</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-time">11 months ago</span>
+                    </div>
+                    <p>Brought my Duke 390 after a long ride. They ran a quick diagnostic first, showed me the issues on the spot and offered options instead of pushing replacements. My bike accelerates like the day one I bought it - totally satisfied!</p>
+                    <div class="review-bike">KTM Duke 390</div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">V</div>
+                            <div>
+                                <h4>Vivek T</h4>
+                                <div class="review-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="review-time">9 months ago</span>
+                    </div>
+                    <p>I gave my Dominar 400 for a general service and a few mechanical works, and the job was done exceptionally well. The pricing was very affordable, and the service person was extremely friendly and explained everything clearly. Highly professional and trustworthy!</p>
+                    <div class="review-bike">Bajaj Dominar 400</div>
+                </div>
+            </div>
+
+            <div class="google-reviews-cta">
+                <a href="https://maps.app.goo.gl/JXVP9yfVY2yem8Rx5" target="_blank" class="btn btn-outline">
+                    <i class="fab fa-google"></i> View All Google Reviews
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-target="1300">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number">4.7</div>
+                    <div class="stat-label">Average Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="stat-number" data-target="20">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Bikes Serviced</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book Your Service</h2>
+                <p>Get in Touch - We're Here to Help</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>Samayapuram Main Rd,<br>Kandasamy Nagar, Porur,<br>Chennai, Tamil Nadu 600116</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p><a href="tel:09841127297">098411 27297</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday<br>8:30 AM - 9:00 PM</p>
+                            <p class="closed-day">Sunday: Closed</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/919841127297" target="_blank">Chat with us on WhatsApp</a></p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://maps.app.goo.gl/JXVP9yfVY2yem8Rx5" target="_blank" title="Google Maps">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="https://wa.me/919841127297" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="booking-form">
+                    <h3>Request a Service</h3>
+                    <form id="serviceForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="brand">Bike Brand *</label>
+                                <select id="brand" name="brand" required>
+                                    <option value="">Select Brand</option>
+                                    <option value="Royal Enfield">Royal Enfield</option>
+                                    <option value="Yamaha">Yamaha</option>
+                                    <option value="KTM">KTM</option>
+                                    <option value="Bajaj">Bajaj</option>
+                                    <option value="Honda">Honda</option>
+                                    <option value="TVS">TVS</option>
+                                    <option value="Suzuki">Suzuki</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="model">Bike Model *</label>
+                                <input type="text" id="model" name="model" placeholder="e.g., Classic 350" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Type *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select Service</option>
+                                <option value="General Service">General Service</option>
+                                <option value="Full Service">Full Service</option>
+                                <option value="Engine Repair">Engine Repair</option>
+                                <option value="Brake Service">Brake Service</option>
+                                <option value="Belt Drive Installation">Belt Drive Installation</option>
+                                <option value="Clutch Service">Clutch Service</option>
+                                <option value="Other">Other / Custom</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Describe Issues / Additional Info</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about any specific issues with your bike..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Submit Booking Request
+                        </button>
+
+                        <p class="form-note">
+                            <i class="fas fa-info-circle"></i> We'll contact you within 2 hours to confirm your booking
+                        </p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="map-section">
+                <h3>Find Us on Map</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.6713735952936!2d80.1507153!3d13.0430886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52610f6e64dd05%3A0x5fad32e48741af82!2sSABARI%20bike%20service%20point!5e0!3m2!1sen!2sin!4v1700000000000"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+                <div style="text-align: center;">
+                    <a href="https://maps.app.goo.gl/JXVP9yfVY2yem8Rx5" target="_blank" class="btn btn-outline">
+                        <i class="fas fa-directions"></i> Get Directions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Common Questions About Our Services</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you provide detailed bills with spare parts breakdown?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide complete billing with detailed spare parts breakdown and service charges. Full transparency is our commitment to you.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>How long does a typical service take?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>General service takes 1-2 days. Full service may take 2-3 days. Major repairs like engine rebuild can take 3-7 days. We'll confirm the exact timeline when you book.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you share service progress updates?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We send photos and videos via WhatsApp showing work progress, parts that need replacement, and completed work. You stay informed throughout the service.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Which bikes do you specialize in?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We service all brands, with special expertise in Royal Enfield models (Classic 350, Interceptor 650, GT 650, Hunter 350, etc.). We're known as Royal Enfield specialists in Porur.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Are the spare parts genuine?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We use only genuine OEM parts for all repairs. No duplicate or aftermarket parts unless specifically requested by the customer for budget reasons.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>What is the cost of a general service?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Pricing varies by bike model and condition. We provide a detailed estimate before starting any work. No hidden charges - what we quote is what you pay.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Do you offer belt drive installation for Royal Enfield?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We're experts in chain-to-belt conversion for Royal Enfield Classic 350 and other models. This provides smoother ride quality and requires less maintenance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h4>Can I get same-day service?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>For minor repairs and general service, same-day service is often possible if you come early in the morning. Call us to check availability: 098411 27297</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/919841127297?text=Hi,%20I%20want%20to%20book%20a%20service%20for%20my%20bike" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Call Float Button -->
+    <a href="tel:09841127297" class="call-float">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-float" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-motorcycle"></i> SABARI Bike Service Point</h3>
+                    <p>Your trusted partner for professional two-wheeler care in Chennai. Over 20 years of excellence in bike service and repair.</p>
+                    <div class="footer-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span>4.7/5 (1,313 Reviews)</span>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#why-us">Why Choose Us</a></li>
+                        <li><a href="#reviews">Customer Reviews</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li>General Service</li>
+                        <li>Full Service</li>
+                        <li>Engine Repair</li>
+                        <li>Brake Service</li>
+                        <li>Belt Drive Installation</li>
+                        <li>Clutch Service</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Samayapuram Main Rd, Porur<br>Chennai - 600116</li>
+                        <li><i class="fas fa-phone-alt"></i> <a href="tel:09841127297">098411 27297</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8:30 AM - 9:00 PM</li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/919841127297" target="_blank">WhatsApp Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 SABARI Bike Service Point. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for Bike Enthusiasts</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== MOBILE NAVIGATION =====
+        const navToggle = document.getElementById('navToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        navToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            navToggle.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                navToggle.classList.remove('active');
+            });
+        });
+
+        // ===== SMOOTH SCROLLING =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 80;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ===== NAVBAR BACKGROUND ON SCROLL =====
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                navbar.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // ===== ACTIVE NAVIGATION LINK =====
+        const sections = document.querySelectorAll('section[id]');
+
+        function highlightNavigation() {
+            const scrollY = window.pageYOffset;
+
+            sections.forEach(section => {
+                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 100;
+                const sectionId = section.getAttribute('id');
+                const navLink = document.querySelector(`.nav-menu a[href="#${sectionId}"]`);
+
+                if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                    navLink?.classList.add('active');
+                } else {
+                    navLink?.classList.remove('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightNavigation);
+
+        // ===== STATS COUNTER ANIMATION =====
+        const stats = document.querySelectorAll('.stat-number');
+        let animated = false;
+
+        function animateStats() {
+            if (animated) return;
+            
+            const statsSection = document.querySelector('.stats');
+            const statsSectionTop = statsSection.offsetTop;
+            const statsSectionHeight = statsSection.offsetHeight;
+            
+            if (window.pageYOffset > statsSectionTop - window.innerHeight + statsSectionHeight / 2) {
+                stats.forEach(stat => {
+                    const target = parseInt(stat.getAttribute('data-target'));
+                    if (target) {
+                        const increment = target / 100;
+                        let current = 0;
+                        
+                        const updateCounter = () => {
+                            current += increment;
+                            if (current < target) {
+                                stat.textContent = Math.floor(current);
+                                setTimeout(updateCounter, 20);
+                            } else {
+                                stat.textContent = target + '+';
+                            }
+                        };
+                        
+                        updateCounter();
+                    }
+                });
+                animated = true;
+            }
+        }
+
+        window.addEventListener('scroll', animateStats);
+
+        // ===== FAQ ACCORDION =====
+        const faqItems = document.querySelectorAll('.faq-item');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all items
+                faqItems.forEach(faq => faq.classList.remove('active'));
+                
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // ===== FORM SUBMISSION =====
+        const serviceForm = document.getElementById('serviceForm');
+
+        serviceForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(serviceForm);
+            const data = Object.fromEntries(formData);
+            
+            // Create WhatsApp message
+            const message = `
+*New Service Booking Request*
+
+*Name:* ${data.name}
+*Phone:* ${data.phone}
+*Email:* ${data.email || 'Not provided'}
+*Bike:* ${data.brand} ${data.model}
+*Service Type:* ${data.service}
+*Preferred Date:* ${data.date || 'Flexible'}
+*Message:* ${data.message || 'No additional details'}
+            `.trim();
+            
+            // Encode message for WhatsApp
+            const whatsappURL = `https://wa.me/919841127297?text=${encodeURIComponent(message)}`;
+            
+            // Open WhatsApp
+            window.open(whatsappURL, '_blank');
+            
+            // Show success message
+            alert('Thank you! Your booking request has been sent via WhatsApp. We will contact you shortly.');
+            
+            // Reset form
+            serviceForm.reset();
+        });
+
+        // ===== SCROLL REVEAL ANIMATIONS =====
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Elements to animate
+        const animateElements = document.querySelectorAll('.service-card, .brand-card, .why-card, .review-card, .gallery-item');
+
+        animateElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // ===== GALLERY LIGHTBOX =====
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const img = item.querySelector('img');
+                const lightbox = document.createElement('div');
+                lightbox.className = 'lightbox';
+                lightbox.innerHTML = `
+                    <div class="lightbox-content">
+                        <span class="lightbox-close">&times;</span>
+                        <img src="${img.src}" alt="${img.alt}">
+                    </div>
+                `;
+                
+                document.body.appendChild(lightbox);
+                document.body.style.overflow = 'hidden';
+                
+                // Close lightbox
+                const closeBtn = lightbox.querySelector('.lightbox-close');
+                closeBtn.addEventListener('click', () => {
+                    document.body.removeChild(lightbox);
+                    document.body.style.overflow = 'auto';
+                });
+                
+                lightbox.addEventListener('click', (e) => {
+                    if (e.target === lightbox) {
+                        document.body.removeChild(lightbox);
+                        document.body.style.overflow = 'auto';
+                    }
+                });
+            });
+        });
+
+        // ===== SET MINIMUM DATE FOR BOOKING =====
+        const dateInput = document.getElementById('date');
+        if (dateInput) {
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+        }
+
+        // ===== CONSOLE MESSAGE =====
+        console.log('%cSABARI Bike Service Point', 'color: #ff6f00; font-size: 24px; font-weight: bold;');
+        console.log('%cWebsite developed for professional two-wheeler care', 'color: #1a237e; font-size: 14px;');
+
+        // ===== SCROLL TO TOP =====
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        if (scrollTopBtn) {
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 500) {
+                    scrollTopBtn.classList.add('visible');
+                } else {
+                    scrollTopBtn.classList.remove('visible');
+                }
+            });
+
+            scrollTopBtn.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        }
+    </script>
+</body>
+</html>
